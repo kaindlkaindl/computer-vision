@@ -1,7 +1,7 @@
 path: ./cnn_dataset_v2
-train: train
-val: val
-test: test
+train: images/train
+val: images/val
+test: images/test
 names:
   0: hex_nut
   1: washer
